@@ -43,5 +43,5 @@ int searchRecursive(vector<int> &nums,int low,int high, int target){
 int main()
 {
     vector<int> nums = {-1, 0, 3, 5, 9, 12};
-    cout << searchRecursive(nums, 0,nums.size(),9);
+    cout << searchRecursive(nums, 0,nums.size()-1,9);
 }
