@@ -1,0 +1,4 @@
+Amount is in negative
+Cannot withdraw amount greater than balance
+Bank account name is : swapnil and balance is : 1000
+Bank account name is : swapnil2 and balance is : 2500
